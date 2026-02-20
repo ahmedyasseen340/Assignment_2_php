@@ -1,0 +1,29 @@
+.header {
+  background-image: url(../images/products.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+.text {
+  text-align: center;
+  margin-top: 300px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: sans-serif;
+  animation-name: x;
+  animation-duration: 3s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+@keyframes x {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
